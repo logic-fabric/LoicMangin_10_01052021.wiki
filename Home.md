@@ -2,4 +2,4 @@
 
 ## Fonctionnalités par page et droits utilisateur
 
-![Fonctionnalités par page et droits utilisateur](./doc/features-by-page.pdf)
+[Fonctionnalités par page et droits utilisateur](./doc/features-by-page.pdf)
